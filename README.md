@@ -67,7 +67,7 @@ chmod +x *.sh tools/*.py
 ```
 Este script:
 * Detecta el gestor de paquetes (`apt` o `pacman`) e instala compiladores, `cmake`, la toolchain `arm-none-eabi` y las bibliotecas de audio/ventana (ALSA, udev, X11, xkbcommon).
-* Instala **Rust** con `rustup` en `~/.cargo` si no hay uno ≥ 1.85 (Debian 11 trae 1.48 y Debian 12 trae 1.63, que no sirven). No necesita root.
+* Instala **Rust** con `rustup` en `~/.cargo` si no hay uno ≥ 1.85.
 * Clona `zeldaret/tmc` y compila `agbcc`.
 
 ### 2. Extraer símbolos y compilar el juego
