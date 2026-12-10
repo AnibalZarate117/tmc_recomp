@@ -44,19 +44,10 @@ NOTA: La ROM del juego no viene incluida en el repositorio, deberas suministrar 
 ---
 
 ## Uso en Linux
-
-Distribuciones soportadas:
-
-| Familia | Ejemplos                                                          | Gestor |
-|---------|-------------------------------------------------------------------|--------|
-| Debian  | Debian 11/12/13, Devuan 4/5/6, **loc-OS**, Ubuntu, Linux Mint, MX | `apt`  |
-| Arch    | Arch, Manjaro, EndeavourOS                                        |`pacman`|
-
 El flujo en Linux realiza el proceso completo: instala herramientas, compila `zeldaret/tmc` para extraer los símbolos exactos de las funciones y compila la versión nativa (`MinishCap.so`).
 
-Requisitos previos: conexión a internet, unos **6 GB libres** (compiladores de Rust y ARM más archivos intermedios)
+Requisitos previos: conexión a internet, unos 6 GB libres (compiladores de Rust y ARM más archivos intermedios)
 
-> **Importante:** la ruta de la carpeta del proyecto **no debe tener espacios** (p. ej. usa `~/tmc_recomp`
 
 ### 1. Instalar dependencias (opcional, el script 01 lo hace automático)
 Copia la carpeta `tmc_recomp/` (o solo `tmc_recomp/linux/`) a tu carpeta personal y ejecuta:
